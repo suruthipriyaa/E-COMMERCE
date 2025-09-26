@@ -1,17 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: poppins;
+    font-family:  "DM Serif Display", serif;
     list-style-type: none;
 }
 body{
-    background-color:lightblue;
+    background: rgb(130,106 ,251);
 
 }
 nav{
-    background-color:teal;
-    height: 100px;
+    background-color:black;
+    height: 50px;
     width: 100%;
     color: white; 
     padding: 30px;
@@ -22,13 +23,22 @@ nav img{
     border-radius: 50%;
     margin-left: 1%;
 }
-/* .men{
-   margin-top: -1%;
-   margin-left: 1%;
-   
-} */
 ul,h1,li{
     display: inline-block;
+ 
+}
+nav h1{
+    position: relative;
+    margin-top: -50%;
+       font-size: 20px;
+    /* padding: 20px;
+    color: white;
+    top: -15%;
+    position: relative; */
+
+}
+nav ul{
+       margin-top: -2%;
 }
 ul li a{
     color: rgb(128, 128, 128);
@@ -46,14 +56,14 @@ li a{
 }
 ul{
     float: right;
-    padding:20px;
+    padding:5px;
     margin-right: 10px;
 }
 .index{
      display: flex;
     flex-direction: column;
     align-items: center;
-    background: url(./logo.jpg);
+    background: #fff;
     background-repeat: no-repeat;
     background-size: cover;
     justify-content: center;
@@ -61,8 +71,8 @@ ul{
     text-align: center;
     border-radius: 20px;
     box-shadow: 10px 10px 10px black;
-    width: 90%;
-    margin-left: 5%;
+    width: 60%;
+    margin-left: 20%;
     margin-top: 1.5%;
 }
 .head{
@@ -113,38 +123,99 @@ h2{
     font-size: 1rem;
     color: black;
 }
-.contact{
-     align-items: center;
-    background-color: aliceblue;
-    justify-content: center;
-    padding: 30px;
-    text-align: center;
-    border-radius: 20px;
-    box-shadow: 10px 10px 10px black;
-    height: 500px;
-    margin: 50px;
-    width: 500px;
-   margin-left: 30%;
+
+.container{
+    margin: 2% 10% 0 18%;
+    position: relative;
+    max-width: 700px;
+    width: 100%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0,0,0.1);
 }
-.contact h1{
+.container header{
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: 500;
     text-align: center;
-    padding: 20px;
 }
-input[type="text"]{
-    border-radius: 10px;
-    padding: 5px;
-    text-align: center;
-    text-transform: uppercase;
+.container .form{
+    margin-top: 30px;
+
 }
-input[type="number"]{
-    border-radius: 10px;
-    padding: 5px;
-    text-align: center;
-    text-transform: uppercase;
+.form .input-box{
+    width: 100%;
+    margin-top: 20px;
 }
-input[type="ratio"]{
-    border-radius: 10px;
-    padding: 5px;
-    text-align: center;
-    text-transform: uppercase;
+.input-box label{
+    color: #333;
+
+}
+.form .input-box input{
+    position: relative;
+    height: 50px;
+    width: 100%;
+    outline: none;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0 15px;
+    font-size: 1rem;
+    color: #707070;
+    margin-top: 8px;
+}
+.form .gender-box{
+    margin-top: 20px;
+
+}
+.gender-box h3{
+    color: #333;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+.form .column{
+    display: flex;
+    column-gap: 15px;
+
+}
+.form .gender-option{
+    display: flex;
+    align-items: center;
+    column-gap: 50px;
+    flex-wrap: wrap;
+}
+.form .gender{
+    column-gap: 5px;
+    cursor: pointer;
+}
+.gender input{
+    accent-color:  rgb(130,106 ,251);
+}
+.form button{
+    height: 55px;
+    width: 50%;
+    background-color:  rgb(130,106 ,251);
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    margin-top: 30px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 400;
+    transition: all 0.2s ease;
+    margin-left: 25%;
+} 
+.form button:hover{
+background-color:  rgb(168, 106, 250);
+}
+/* responsive */
+
+@media screen and (max-width:500px){
+   .form .column{
+    flex-wrap: wrap;
+   } 
+   .form .gender-option{
+    row-gap: 15px;
+   }
 }
